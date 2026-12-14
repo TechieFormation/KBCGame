@@ -1,0 +1,78 @@
+@import "tailwindcss";
+
+@layer base {
+  body {
+    font-family: 'Plus Jakarta Sans', 'Noto Sans Devanagari', system-ui, -apple-system, sans-serif;
+    background-color: #02071a;
+    background-image: 
+      radial-gradient(circle at 50% 20%, rgba(13, 37, 102, 0.45) 0%, transparent 60%),
+      radial-gradient(circle at 50% 85%, rgba(6, 18, 54, 0.6) 0%, transparent 70%);
+    color: #f8fafc;
+    overflow-x: hidden;
+  }
+}
+
+.font-cinzel {
+  font-family: 'Cinzel', serif;
+}
+
+.font-rajdhani {
+  font-family: 'Rajdhani', sans-serif;
+}
+
+.font-devanagari {
+  font-family: 'Noto Sans Devanagari', 'Plus Jakarta Sans', sans-serif;
+}
+
+/* Official KBC Studio Theme Gradient & Background */
+.kbc-bg-arena {
+  background: radial-gradient(ellipse at 50% 40%, #081747 0%, #030a24 55%, #010412 100%);
+}
+
+.kbc-gold-gradient {
+  background: linear-gradient(135deg, #fce881 0%, #d4af37 40%, #b8860b 70%, #ffd700 100%);
+}
+
+.kbc-gold-text {
+  background: linear-gradient(135deg, #fff2a3 0%, #ffd700 50%, #d4af37 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* KBC Signature Hexagon/Diamond Option Borders */
+.kbc-hex-card {
+  position: relative;
+  background: linear-gradient(90deg, #051033 0%, #0c2161 50%, #051033 100%);
+  border: 1.5px solid rgba(229, 184, 66, 0.5);
+  box-shadow: 0 4px 20px -2px rgba(0, 0, 0, 0.8), inset 0 0 15px rgba(229, 184, 66, 0.1);
+}
+
+.kbc-hex-card:hover {
+  border-color: rgba(255, 215, 0, 0.9);
+  box-shadow: 0 0 25px 2px rgba(229, 184, 66, 0.35), inset 0 0 20px rgba(229, 184, 66, 0.2);
+}
+
+.kbc-gold-glow {
+  text-shadow: 0 0 12px rgba(255, 215, 0, 0.7), 0 0 24px rgba(217, 119, 6, 0.4);
+}
+
+.kbc-gold-border {
+  border-color: #ffd700;
+  box-shadow: 0 0 15px rgba(255, 215, 0, 0.5);
+}
+
+/* Custom Scrollbar for ladder and leaderboard */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: rgba(3, 10, 36, 0.8);
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(229, 184, 66, 0.35);
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(255, 215, 0, 0.7);
+}

@@ -1,0 +1,6 @@
+{
+  "name": "KBC Live Game Show",
+  "description": "Live 2-Player Kaun Banega Crorepati Game Show clone with real-time multiplayer, authentic lifelines, dynamic timer, sound effects, and persistent leaderboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
